@@ -1,5 +1,5 @@
 # 概述
-EarthWorm AutoTesting 自动化测试框架是Issac同学在Dagger、Java ScriptEngine、Java Selenium的基础上封装的自动化测试框架；
+EarthWorm AutoTesting(中文：地龙自动化测试) 自动化测试框架是Issac同学在Dagger、Java ScriptEngine、Java Selenium的基础上封装的自动化测试框架；
 
 # 名字由来
 Issac同学最初设想是希望测试能像地龙耕土一样，深入土中，保证土质的疏松，为植物提供充足的氧分和营养；
