@@ -1,5 +1,5 @@
 # 概述
-EarthWorm AutoTesting 自动化测试框架是在Dagger、Java ScriptEngine、Java Selenium的基础上封装的自动化测试框架；
+EarthWorm AutoTesting 自动化测试框架是Issac同学在Dagger、Java ScriptEngine、Java Selenium的基础上封装的自动化测试框架；
 
 以JS文件作为测试用例介质，方便前端JS开发人员、后端Java开发人员及完全不懂编码的小白进行自动化测试；其中定义了几十种常见浏览器客户端动作；
 
@@ -41,3 +41,7 @@ maven构建后，会生成一个*.gz文件，直接解压，跟目录有go.bat,�
 
 # 附
 目前该项目只是个初级版本，能满足常用的浏览器操作，日志也相对比较简陋，还期待感兴趣的小伙伴一起努力完善她！3Q！
+
+# 联系我
+email：Issac_czy@163.com
+QQ:641146966
