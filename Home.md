@@ -11,11 +11,17 @@ EarthWorm AutoTesting以JS文件作为测试用例介质；方便前端JS开发�
   ![](http://a1.qpic.cn/psb?/V13OYKPk47gl5l/E.VS94Eszu7QccrMR5tlncUUeXukHx0rXPNFJDTi6p8!/b/dOEAAAAAAAAA&bo=CwHzAQAAAAABB9g!&rf=viewer_4)
 
 该项目是用Maven进行管理，一下是对目录的用途说明：
+
 java：基本的java代码存放地；
+
 bin：项目打包后，运行脚本存放地；
+
 config/caseResult：测试日志存放地；
+
 config/res：浏览器驱动器存放地；
+
 config/screenshot：屏幕截图存放地；
+
 config/testCase：测试用例存放地；
 
 
@@ -29,3 +35,6 @@ maven构建后，会生成一个*.gz文件，直接解压，跟目录有go.bat,�
 ![](http://a3.qpic.cn/psb?/V13OYKPk47gl5l/25lb062Pd9iSU7x4pXzPIbcyqn10pTjPy8USVdk*6WE!/b/dOMAAAAAAAAA&bo=uwSAAgAAAAAFAB4!&rf=viewer_4)
 
 ![](http://a3.qpic.cn/psb?/V13OYKPk47gl5l/dr3vKupDToIbVjqZlOkPSa7e2N5zLtqHf8UazPzN7bk!/b/dOMAAAAAAAAA&bo=rASAAgAAAAAFAAk!&rf=viewer_4)
+
+# 附
+目前该项目只是个初级版本，里面很多东西还不完善，但下载下来打包即可使用，至少目前功能性测试已经没太大问题，只是样式方面还有待提升！
