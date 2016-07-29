@@ -24,33 +24,23 @@ EarthWorm AutoTesting以JS文件作为测试用例介质；
 编程小白；
 
 # 目录结构如图
-  ![](http://a1.qpic.cn/psb?/V13OYKPk47gl5l/E.VS94Eszu7QccrMR5tlncUUeXukHx0rXPNFJDTi6p8!/b/dOEAAAAAAAAA&bo=CwHzAQAAAAABB9g!&rf=viewer_4)
+  ![](http://a3.qpic.cn/psb?/V13OYKPk47gl5l/a99.uf4iKzuAH48AknIf0kpWLEyeCa3yKvYHRN5QFNo!/b/dP4AAAAAAAAA&bo=gAKVAgAAAAAFBzE!&rf=viewer_4)
 
-该项目是用Maven进行管理，一下是对目录的用途说明：
-
-java：基本的java代码存放地；
-
-bin：项目打包后，运行脚本存放地；
-
-config/caseResult：测试日志存放地；
-
-config/res：浏览器驱动器存放地；
-
-config/screenshot：屏幕截图存放地；
-
-config/testCase：测试用例存放地；
-
+# 打包后的目录
+![](http://a3.qpic.cn/psb?/V13OYKPk47gl5l/UpMc0fONwjaGjbv5uFXP1LBs5XdXRJ3vXDzIRzEYvjc!/b/dKcAAAAAAAAA&bo=rgENAQAAAAAFB4c!&rf=viewer_4)
 
 # 使用方法
 maven构建后，会生成一个*.gz文件，直接解压，跟目录有go.bat,直接双击运行；项目中有提供示例用例
+![](http://a3.qpic.cn/psb?/V13OYKPk47gl5l/2x1CTK7n2wmYdM5kSWED2uYvR8kaYyNCAQgpQBxhR4Y!/b/dK0AAAAAAAAA&bo=ogI*AQAAAAAFB7o!&rf=viewer_4)
 
 双击运行效果如图：
-![](http://a1.qpic.cn/psb?/V13OYKPk47gl5l/1bI9wNV27DGVSM7ZMvzoYqI9mQgCA6AORMRl.BTX3dM!/b/dHEBAAAAAAAA&bo=2wPbAQAAAAAFACE!&rf=viewer_4)
+![](http://a1.qpic.cn/psb?/V13OYKPk47gl5l/15Xw6naQVxJT19aJlswTFcedHXOF6HsCu*lR*GTRnm4!/b/dAIBAAAAAAAA&bo=pgJnAgAAAAAFB.U!&rf=viewer_4)
 
 # 运行结果/日志
-![](http://a3.qpic.cn/psb?/V13OYKPk47gl5l/25lb062Pd9iSU7x4pXzPIbcyqn10pTjPy8USVdk*6WE!/b/dOMAAAAAAAAA&bo=uwSAAgAAAAAFAB4!&rf=viewer_4)
+![](http://a2.qpic.cn/psb?/V13OYKPk47gl5l/sooeYMnVhvjpPFEEJ3BGREid*0bH6myncN2U.pzvkdY!/b/dPoAAAAAAAAA&bo=KwWAAgAAAAAFB4g!&rf=viewer_4)
 
-![](http://a3.qpic.cn/psb?/V13OYKPk47gl5l/dr3vKupDToIbVjqZlOkPSa7e2N5zLtqHf8UazPzN7bk!/b/dOMAAAAAAAAA&bo=rASAAgAAAAAFAAk!&rf=viewer_4)
+![](http://a2.qpic.cn/psb?/V13OYKPk47gl5l/oKGzyl41Sjg9SIOgj46Iy0IjR3yW0oSX3jI11tZNHNA!/b/dKYAAAAAAAAA&bo=xQSAAgAAAAAFB2c!&rf=viewer_4)
+红色区域标识测试异常的内容
 
 # 附
 目前该项目只是个初级版本，能满足常用的浏览器操作，日志也相对比较简陋，还期待感兴趣的小伙伴一起努力完善她！3Q！
